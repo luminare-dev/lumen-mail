@@ -8,6 +8,18 @@ the Conventional Commit titles of the merged pull requests; do not edit entries 
 <!-- release-please inserts each new release above the first line that starts with "## ["
      (or "## " and a digit). Keep the "Origin" entry below as the last entry of this file. -->
 
+## [0.3.0](https://github.com/luminare-dev/lumen-mail/compare/v0.2.0...v0.3.0) (2026-12-25)
+
+
+### Added
+
+* publish the customizer on GitHub Pages ([#31](https://github.com/luminare-dev/lumen-mail/issues/31)) ([607545b](https://github.com/luminare-dev/lumen-mail/commit/607545bfd857ff35481f32b0b73a1fb91524ef8c))
+
+
+### Fixed
+
+* customizer page shows 0.2.0, release PRs keep it current ([#29](https://github.com/luminare-dev/lumen-mail/issues/29)) ([f8a814e](https://github.com/luminare-dev/lumen-mail/commit/f8a814eeb4dad2a58029558bc56d1e08804455f3))
+
 ## [0.2.0](https://github.com/luminare-dev/lumen-mail/compare/v0.1.2...v0.2.0) (2026-11-27)
 
 
