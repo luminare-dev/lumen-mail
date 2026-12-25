@@ -85,8 +85,9 @@ Fixes go into the latest minor release only.
 
 Colours for light and dark mode, fonts, text size, radius, spacing, logos, favicon, login
 background and custom CSS come from a Lumen token file, the same format as the other Lumen
-themes. Open [customizer/lumen-mail-customizer.html](customizer/lumen-mail-customizer.html) in a
-browser (offline, nothing is uploaded), check the live preview and download a customization ZIP.
+themes. Open the customizer at <https://luminare-dev.github.io/lumen-mail/> or open
+[customizer/lumen-mail-customizer.html](customizer/lumen-mail-customizer.html) in a browser
+(it runs offline, nothing is uploaded), check the live preview and download a customization ZIP.
 On the server, `lumen-mail apply-custom <zip> --roundcube <root>` checks it and, with `--yes`,
 rebuilds the skin with it. See [docs/customize.md](docs/customize.md).
 
